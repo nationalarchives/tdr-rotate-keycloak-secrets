@@ -24,7 +24,7 @@ jobs:
     permissions:
       id-token: write
       contents: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_deploy.yml@cd62f21505397a0dc62bda0384f0101f7ccaca2a # v.0.0.54
+    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_deploy.yml@f309d6765bda2d6320c581fb66563685daf65645 # v.0.0.57
     with:
       lambda-name: rotate-keycloak-secrets
       deployment-package: rotate-keycloak-secrets.jar
