@@ -9,7 +9,7 @@ jobs:
     permissions:
       contents: write
       id-token: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@cd62f21505397a0dc62bda0384f0101f7ccaca2a # v.0.0.54
+    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@f309d6765bda2d6320c581fb66563685daf65645 # v.0.0.57
     with:
       lambda-name: rotate-keycloak-secrets
       repo-name: tdr-rotate-keycloak-secrets
